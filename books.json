@@ -1,0 +1,15 @@
+[
+    {
+        "title": "Harry Potter",
+        "author": "J.K Rowling",
+        "genre": "Fantasy",
+        "total_pages": 223,
+        "pages_read": 223,
+        "completed": true,
+        "reading_sessions": [
+            100,
+            50,
+            73
+        ]
+    }
+]
