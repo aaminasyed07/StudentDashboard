@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1b6bf718-bc13-4b2a-b99a-03e6c6fa26dc" name="Changes" comment="Initial calc">
+    <list default="true" id="1b6bf718-bc13-4b2a-b99a-03e6c6fa26dc" name="Changes" comment="Program using Pandas">
+      <change afterPath="$PROJECT_DIR$/FILE.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Book_Reading.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/books.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -18,6 +19,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Jupyter Notebook" />
         <option value="Python Script" />
       </list>
     </option>
@@ -40,60 +42,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000000001258" />
-      <entry key="S2" value="1.0010590848113752" />
-      <entry key="S5" value="1.0658397783571245" />
-      <entry key="S10" value="1.3039633384115619" />
-      <entry key="S30" value="2.216425219551506" />
-      <entry key="S60" value="2.9254219313555705" />
-      <entry key="M2" value="3.9061822858881463" />
-      <entry key="M5" value="7.6390408900446785" />
-      <entry key="M10" value="16.244250508261707" />
-      <entry key="M15" value="24.259231968478236" />
-      <entry key="M30" value="39.53945634913524" />
-      <entry key="H1" value="52.100742728589864" />
-      <entry key="H2" value="60.250225493751394" />
-      <entry key="H4" value="64.90543182743488" />
-      <entry key="D1" value="69.11856215032017" />
-      <entry key="W1" value="69.87326314325058" />
+      <entry key="MS500" value="1.0000000112015492" />
+      <entry key="S2" value="1.0290743078734517" />
+      <entry key="S5" value="1.6093648560969127" />
+      <entry key="S10" value="2.8931600178319856" />
+      <entry key="S30" value="7.247629334159393" />
+      <entry key="S60" value="12.729128378312211" />
+      <entry key="M2" value="22.55145633954287" />
+      <entry key="M5" value="47.60199283677834" />
+      <entry key="M10" value="79.13823930946451" />
+      <entry key="M15" value="103.94436172049681" />
+      <entry key="M30" value="157.32030380126952" />
+      <entry key="H1" value="216.53333856593213" />
+      <entry key="H2" value="276.2312869010048" />
+      <entry key="H4" value="333.90566055574703" />
+      <entry key="D1" value="421.64389135384727" />
+      <entry key="W1" value="443.16359839106843" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1636933177050987E-157" />
-      <entry key="S2" value="5.8406291967347556E-40" />
-      <entry key="S5" value="2.0257407012671876E-16" />
-      <entry key="S10" value="1.4232851791778016E-8" />
-      <entry key="S30" value="0.0024234309071183057" />
-      <entry key="S60" value="0.049228487014159904" />
-      <entry key="M2" value="0.22224413737819815" />
-      <entry key="M5" value="0.5977204708469362" />
-      <entry key="M10" value="1.0348619815075093" />
-      <entry key="M15" value="1.3663703593104535" />
-      <entry key="M30" value="1.941943221312923" />
-      <entry key="H1" value="2.3880970701359048" />
-      <entry key="H2" value="2.669527178731493" />
-      <entry key="H4" value="2.8280778354929863" />
-      <entry key="D1" value="2.970366288910266" />
-      <entry key="W1" value="2.9957419103811866" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.902643396419103E-139" />
+      <entry key="S5" value="3.2489494872994467E-56" />
+      <entry key="S10" value="1.8024842543832232E-28" />
+      <entry key="S30" value="5.648812504639211E-10" />
+      <entry key="S60" value="2.3767230601691637E-5" />
+      <entry key="M2" value="0.004875181137347403" />
+      <entry key="M5" value="0.11996911356453167" />
+      <entry key="M10" value="0.3901529728611902" />
+      <entry key="M15" value="0.6512457995797537" />
+      <entry key="M30" value="1.265557605165021" />
+      <entry key="H1" value="1.943355785914355" />
+      <entry key="H2" value="2.73729740501428" />
+      <entry key="H4" value="3.7099243537742193" />
+      <entry key="D1" value="5.457301903346749" />
+      <entry key="W1" value="5.917075191771404" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9138314502294005" />
-      <entry key="MS500" value="0.9821395952646286" />
-      <entry key="S2" value="0.9965593669941453" />
-      <entry key="S5" value="1.0639293102501488" />
-      <entry key="S10" value="1.3028010138190744" />
-      <entry key="S30" value="2.2179792931054583" />
-      <entry key="S60" value="2.9720178322440494" />
-      <entry key="M2" value="4.1218958371040015" />
-      <entry key="M5" value="8.21442881437879" />
-      <entry key="M10" value="17.237855557235957" />
-      <entry key="M15" value="25.579384015278865" />
-      <entry key="M30" value="41.44078287216172" />
-      <entry key="H1" value="54.461449260572735" />
-      <entry key="H2" value="62.90377914930918" />
-      <entry key="H4" value="67.72487490909334" />
-      <entry key="D1" value="72.08739181872093" />
-      <entry key="W1" value="72.86878304482413" />
+      <entry key="MS100" value="0.8766057213160351" />
+      <entry key="MS500" value="0.9740042762040356" />
+      <entry key="S2" value="1.019369335102058" />
+      <entry key="S5" value="1.5802817057618521" />
+      <entry key="S10" value="2.85117153969264" />
+      <entry key="S30" value="7.164849051537604" />
+      <entry key="S60" value="12.626984579859135" />
+      <entry key="M2" value="22.45205150964749" />
+      <entry key="M5" value="47.63080403354445" />
+      <entry key="M10" value="79.45081436893547" />
+      <entry key="M15" value="104.52387752515489" />
+      <entry key="M30" value="158.5227775362309" />
+      <entry key="H1" value="218.4266505981542" />
+      <entry key="H2" value="278.9327470531947" />
+      <entry key="H4" value="337.5919015788509" />
+      <entry key="D1" value="427.0956972945213" />
+      <entry key="W1" value="449.0798328735695" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,9 +114,12 @@
     &quot;Python.Input handler.executor&quot;: &quot;Run&quot;,
     &quot;Python.Model.executor&quot;: &quot;Run&quot;,
     &quot;Python.analytics.executor&quot;: &quot;Run&quot;,
+    &quot;Python.emp.executor&quot;: &quot;Run&quot;,
     &quot;Python.external data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.lineclotdemo.executor&quot;: &quot;Run&quot;,
     &quot;Python.main.executor&quot;: &quot;Run&quot;,
     &quot;Python.main2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main3.executor&quot;: &quot;Run&quot;,
     &quot;Python.sample data.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
@@ -127,9 +132,66 @@
     &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
   }
 }</component>
+  <component name="RunManager" selected="Python.main">
+    <configuration name="lineclotdemo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="StudentDashboard" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lineclotdemo.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="StudentDashboard" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+        <item itemvalue="Python.lineclotdemo" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -149,7 +211,13 @@
       <workItem from="1795605357405" duration="2219000" />
       <workItem from="1796207403109" duration="8507000" />
       <workItem from="1796903516496" duration="168000" />
-      <workItem from="1796903742103" duration="375000" />
+      <workItem from="1796903742103" duration="452000" />
+      <workItem from="1796923104986" duration="1488000" />
+      <workItem from="1797230796781" duration="7583000" />
+      <workItem from="1797481535533" duration="9000" />
+      <workItem from="1797505747249" duration="3304000" />
+      <workItem from="1797513499723" duration="446000" />
+      <workItem from="1797523722473" duration="35000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -191,7 +259,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796273916563</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Initial calc">
+      <option name="closed" value="true" />
+      <created>1796904143285</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796904143285</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Program using Pandas">
+      <option name="closed" value="true" />
+      <created>1797513648802</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1797513648802</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -200,16 +284,19 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Initial calc" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial calc" />
+    <MESSAGE value="Program using Pandas" />
+    <option name="LAST_COMMIT_MESSAGE" value="Program using Pandas" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/StudentDashboard$sample_data.coverage" NAME="sample data Coverage Results" MODIFIED="1796282943025" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/StudentDashboard$main3.coverage" NAME="main3 Coverage Results" MODIFIED="1796924673567" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/StudentDashboard$Book_Reading.coverage" NAME="Book_Reading Coverage Results" MODIFIED="1796274846257" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/StudentDashboard$emp.coverage" NAME="emp Coverage Results" MODIFIED="1797513517743" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/StudentDashboard$Input_handler.coverage" NAME="Input handler Coverage Results" MODIFIED="1796282830062" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/StudentDashboard$main.coverage" NAME="main Coverage Results" MODIFIED="1796903752541" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/StudentDashboard$Model.coverage" NAME="Model Coverage Results" MODIFIED="1796282888885" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/StudentDashboard$external_data.coverage" NAME="external data Coverage Results" MODIFIED="1796282784452" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/StudentDashboard$main2.coverage" NAME="main2 Coverage Results" MODIFIED="1796283992065" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/StudentDashboard$main2.coverage" NAME="main2 Coverage Results" MODIFIED="1796923306303" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/StudentDashboard$analytics.coverage" NAME="analytics Coverage Results" MODIFIED="1796282714378" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
